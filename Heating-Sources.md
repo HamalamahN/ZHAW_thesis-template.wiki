@@ -1,4 +1,5 @@
 # Laser Heating Sources
+## Laser Diodes
 [High-Power 2 W
 830 nm Fiber-Coupled
 Diode Laser](https://github.com/HamalamahN/ZHAW_thesis-template/files/9594268/2486l4_ds_cl_ae.pdf)
