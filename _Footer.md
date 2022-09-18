@@ -1,1 +1,0 @@
-Usable Heating Sources
