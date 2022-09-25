@@ -13,6 +13,9 @@ Lasers](https://github.com/HamalamahN/ZHAW_thesis-template/files/9594269/2_3wto5
 ## Collimation Lens
 [Adjustable Collumation Tube](https://www.thorlabs.com/thorproduct.cfm?partnumber=LTN330-A)
 
+## Laser modules
+[https://www.egismos.com/laser-module](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=13252)
+
 # Guide to Laser Diodes
 [Thorlabs](https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=7)
 
