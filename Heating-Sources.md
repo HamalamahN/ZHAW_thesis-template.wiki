@@ -8,4 +8,6 @@ Diode Laser](https://github.com/HamalamahN/ZHAW_thesis-template/files/9594268/24
 TO-56 Packaged Diode
 Lasers](https://github.com/HamalamahN/ZHAW_thesis-template/files/9594269/2_3wto56diodelaser-ds-cl-ae.pdf)
 
+## Collimation Lens
+[Adjustable Collumation Tube](https://www.thorlabs.com/thorproduct.cfm?partnumber=LTN330-A)
 
