@@ -30,3 +30,10 @@ Required Numerical Aperture Lens: >0.52
 Arduino Uno or Similar
 
 #Laser Driver Board
+
+#Suppliers
+
+Mouser,
+Digikey,
+RS-Components,
+Farnell
