@@ -10,13 +10,21 @@
 #Microcontroller
 
 1x Labornetzteil mit Strombegrenzung
+
 For DIY DDL Circuit
+
 1x LM317 Regulator
+
 1x LM350 Regulator
+
 1x 16microfarad 16V capacitor
+
 7x 1N4001 rectifier Diode
+
 2x 10 Ohm resistor
+
 1x 1 Ohm resistor
+
 1x 100 Ohm multiturn Potentiometer
 
 
