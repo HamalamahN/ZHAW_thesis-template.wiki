@@ -7,7 +7,7 @@
 
 [C390TME-A - f = 2.75 mm, NA = 0.55, Mounted Aspheric Lens, ARC: 400 - 600 nm ](https://www.thorlabs.com/thorproduct.cfm?partnumber=C390TME-A)
 
-#Microcontroller
+#Laser Driver Board
 
 1x Labornetzteil mit Strombegrenzung
 
@@ -26,10 +26,6 @@ For DIY DDL Circuit
 1x 1 Ohm resistor
 
 1x 100 Ohm multiturn Potentiometer
-
-
-
-#Laser Driver Board
 
 #Suppliers
 
