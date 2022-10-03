@@ -11,7 +11,7 @@
 
 1x Labornetzteil mit Strombegrenzung
 
-For DIY DDL Circuit
+[For DIY DDL Circuit] (https://laserpointerforums.com/threads/diy-homemade-laser-diode-driver.26339/)
 
 1x LM317 Regulator
 
